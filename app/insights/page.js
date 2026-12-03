@@ -107,10 +107,10 @@ export default function InsightsPage() {
                 <div>
                   <Link
                     href={`/insights/${leadPost.slug}`}
-                    className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-[#04040A] hover:bg-gradient-to-r hover:from-[#2563EB] hover:to-[#4F46E5] text-white text-xs font-semibold transition-all"
+                    className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-gradient-to-r from-[#2563EB] to-[#4F46E5] hover:brightness-110 text-white text-xs font-semibold shadow-[0_8px_22px_rgba(37,99,235,0.28)] transition-all"
                   >
                     <span>Read Full Essay</span>
-                    <ArrowUpRight className="w-4 h-4 text-[#93C5FD]" />
+                    <ArrowUpRight className="w-4 h-4 text-white" strokeWidth={2} />
                   </Link>
                 </div>
               </div>

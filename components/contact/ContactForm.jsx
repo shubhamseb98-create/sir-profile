@@ -116,34 +116,21 @@ export default function ContactForm({ light = false }) {
       {/* Form Header */}
       <div
         className={cn(
-          "pb-4 mb-6 border-b flex items-center justify-between gap-4",
+          "pb-4 mb-6 border-b",
           light ? "border-slate-200" : "border-white/10"
         )}
       >
-        <div>
-          <span
-            className={cn(
-              "text-[11px] font-bold uppercase tracking-[0.16em] block mb-0.5",
-              light ? "text-[#1D4ED8]" : "text-[#93C5FD]"
-            )}
-          >
-            Confidential Consultation Brief
-          </span>
-          <h3 className={cn("text-lg font-normal", light ? "text-slate-900" : "text-white")}>
-            Submit Inquiry Parameters
-          </h3>
-        </div>
         <span
           className={cn(
-            "text-[11px] font-medium inline-flex items-center gap-1.5 px-3 py-1 rounded-full border",
-            light
-              ? "bg-slate-50 border-slate-200 text-slate-600"
-              : "bg-white/5 border-white/15 text-slate-300"
+            "text-[11px] font-bold uppercase tracking-[0.16em] block mb-0.5",
+            light ? "text-[#1D4ED8]" : "text-[#93C5FD]"
           )}
         >
-          <ShieldCheck className={cn("w-3.5 h-3.5", light ? "text-[#1D4ED8]" : "text-[#60A5FA]")} />
-          24h Partner Review
+          Confidential Consultation Brief
         </span>
+        <h3 className={cn("text-lg font-normal", light ? "text-slate-900" : "text-white")}>
+          Submit Inquiry Parameters
+        </h3>
       </div>
 
       <form onSubmit={handleSubmit(onSubmit)} className="space-y-4">
@@ -291,10 +278,7 @@ export default function ContactForm({ light = false }) {
             type="submit"
             disabled={isSubmitting}
             className={cn(
-              "w-full sm:w-auto px-8 py-3 rounded-full text-xs uppercase tracking-[0.14em] font-bold transition-all duration-200 flex items-center justify-center gap-2 cursor-pointer disabled:opacity-60",
-              light
-                ? "bg-[#04040A] hover:bg-gradient-to-r hover:from-[#2563EB] hover:to-[#4F46E5] text-white shadow-md"
-                : "bg-gradient-to-r from-[#2563EB] to-[#4F46E5] text-white hover:brightness-110 shadow-[0_8px_22px_rgba(37,99,235,0.35)]"
+              "w-full sm:w-auto px-8 py-3 rounded-full text-xs uppercase tracking-[0.14em] font-semibold transition-all duration-200 flex items-center justify-center gap-2 cursor-pointer disabled:opacity-60 bg-gradient-to-r from-[#2563EB] to-[#4F46E5] text-white hover:brightness-110 shadow-[0_8px_22px_rgba(37,99,235,0.28)]"
             )}
           >
             {isSubmitting ? (

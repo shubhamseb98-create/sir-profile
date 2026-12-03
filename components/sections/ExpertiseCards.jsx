@@ -205,7 +205,7 @@ export default function ExpertiseCards() {
           aria-label={isPaused ? "Resume domain showcase" : "Pause domain showcase"}
           className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#090F1E]/80 border border-white/15 hover:border-[#60A5FA]/60 text-[10px] font-mono uppercase tracking-widest text-[#DBEAFE] backdrop-blur-md transition-colors cursor-pointer shrink-0 mt-1"
         >
-          {isPaused ? <Play className="w-2.5 h-2.5 text-[#60A5FA]" /> : <Pause className="w-2.5 h-2.5 text-[#60A5FA]" />}
+          {isPaused ? <Play className="w-3 h-3 text-[#60A5FA]" strokeWidth={2} /> : <Pause className="w-3 h-3 text-[#60A5FA]" strokeWidth={2} />}
           <span>{isPaused ? "Paused" : "Auto"}</span>
         </button>
       </div>

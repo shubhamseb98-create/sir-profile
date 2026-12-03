@@ -32,6 +32,7 @@ export default function PrivacyPolicyPage() {
         title="Privacy Policy & Client Data Confidentiality"
         description="Clearly outlined data integrity, client non-disclosure standards, and commercial discretion guidelines governing every advisory mandate."
         breadcrumbs={[{ label: "Privacy Policy" }]}
+        imageSrc="/images/hero/hero-panoramic-boardroom.jpg"
       />
 
       <section className="py-[60px] bg-[#FFFFFF] border-b border-slate-200 font-sans">

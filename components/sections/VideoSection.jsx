@@ -256,8 +256,8 @@ function InstagramReelCard({ reel }) {
             {reel.title}
           </h3>
 
-          <span className="text-[11px] text-[#93C5FD] font-medium inline-flex items-center gap-1 group-hover:translate-x-1 transition-transform pt-0.5">
-            Watch on Instagram <ExternalLink className="w-3 h-3" />
+          <span className="text-[11px] text-[#93C5FD] font-medium inline-flex items-center gap-1.5 group-hover:translate-x-1 transition-transform pt-0.5">
+            Watch on Instagram <ExternalLink className="w-3.5 h-3.5" strokeWidth={2} />
           </span>
         </div>
 
@@ -337,7 +337,7 @@ export default function VideoSection({
             >
               <InstagramIcon className="w-3.5 h-3.5 text-[#60A5FA] group-hover:scale-110 transition-transform" />
               <span>Watch More @indiandheeraj</span>
-              <ExternalLink className="w-3 h-3 text-slate-400 group-hover:text-[#93C5FD] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
+              <ExternalLink className="w-3.5 h-3.5 text-slate-400 group-hover:text-[#93C5FD] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" strokeWidth={2} />
             </a>
           </div>
         </ScrollReveal>

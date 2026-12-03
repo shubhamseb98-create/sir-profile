@@ -4,6 +4,7 @@ import Timeline from "@/components/sections/Timeline";
 import PageCTA from "@/components/sections/PageCTA";
 import BreadcrumbHero from "@/components/ui/BreadcrumbHero";
 import DarkSectionLining from "@/components/ui/DarkSectionLining";
+import PersonalValuesSlider from "@/components/sections/PersonalValuesSlider";
 import { Check } from "lucide-react";
 
 export const metadata = {
@@ -117,6 +118,7 @@ export default function AboutPage() {
         title="About Dheeraj Aggarwal"
         description="Business Consultant, Founder of Web Tycoons, and Strategic Growth Specialist advising leadership teams across India."
         breadcrumbs={[{ label: "About Dheeraj" }]}
+        imageSrc="/images/hero/hero-executive-boardroom.jpg"
       />
 
       {/* 2. Executive Bio & Clean Portrait Split (LIGHT - 60px padding) */}
@@ -278,66 +280,22 @@ export default function AboutPage() {
               </ul>
             </div>
 
-            {/* Right: Personal Values Editorial Visual Grid */}
+            {/* Right: Personal Values GSAP Horizontal Slider */}
             <div className="lg:col-span-7">
-              <SectionHeading
-                eyebrow="ETHICAL FOUNDATION"
-                title="Personal Values"
-                description="The internal compass that dictates how we work, advise, and partner."
-                light={false}
-                compact={true}
-                animate={false}
-                className="!mb-6"
-              />
-
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-5">
-                {values.map((v, idx) => (
-                  <div
-                    key={v.title}
-                    className="group rounded-2xl overflow-hidden bg-[#090F1E] border border-white/10 hover:border-[#60A5FA]/55 transition-colors flex flex-col"
-                  >
-                    <div className="relative aspect-[16/9] w-full overflow-hidden bg-[#04040A] border-b border-white/10">
-                      <Image
-                        src={v.image}
-                        alt={v.title}
-                        fill
-                        sizes="(max-width: 768px) 100vw, 380px"
-                        className="object-cover transition-transform duration-500 ease-out group-hover:scale-[1.03]"
-                      />
-                      <div className="absolute inset-0 bg-gradient-to-t from-[#090F1E]/80 via-transparent to-transparent pointer-events-none" />
-                    </div>
-
-                    <div className="p-5">
-                      <div className="flex items-center justify-between gap-2 mb-2">
-                        <span className="text-[11px] uppercase tracking-[0.16em] font-semibold text-[#93C5FD]">
-                          {v.tag}
-                        </span>
-                        <span className="text-xs font-mono font-bold text-slate-400 tabular-nums">
-                          0{idx + 1}
-                        </span>
-                      </div>
-                      <h4 className="text-base sm:text-lg font-normal text-white mb-1.5">
-                        {v.title}
-                      </h4>
-                      <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
-                        {v.desc}
-                      </p>
-                    </div>
-                  </div>
-                ))}
-              </div>
+              <PersonalValuesSlider values={values} />
             </div>
           </div>
         </div>
       </section>
 
-      {/* 6. Page Closing CTA (LIGHT - 60px padding) */}
+      {/* 6. Page Closing CTA (Framed Obsidian Aurora Card on White - 60px padding) */}
       <PageCTA
+        eyebrow="STRATEGIC ADVISORY"
         title="Looking for a Strategic Advisory Partner?"
         description="Share your current business priorities, conversion challenges, or expansion plans for a confidential diagnostic session."
         primaryAction={{
           label: "Schedule a Consultation",
-          href: "/contact?type=consulting",
+          href: "/contact?type=strategy-call",
         }}
         secondaryAction={{
           label: "View Consulting Mandates",

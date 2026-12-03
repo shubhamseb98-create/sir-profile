@@ -11,7 +11,7 @@ export default function BreadcrumbHero({
   title,
   description,
   breadcrumbs = [{ label: "Home", href: "/" }],
-  imageSrc,
+  imageSrc = "/images/hero/hero-panoramic-boardroom.jpg",
   badge,
   className = "",
 }) {
@@ -22,18 +22,33 @@ export default function BreadcrumbHero({
       {/* Unified Obsidian Architectural Grid & Royal-Blue Depth */}
       <DarkSectionLining variant="blue" showTopBeam={false} showBottomBeam={true} />
 
-      {/* Optional subtle monochrome architectural backdrop — kept restrained for clean legibility */}
+      {/* Crisp Atmospheric Page Banner Image (Right-Weighted for Editorial Legibility) */}
       {imageSrc && (
-        <div className="absolute inset-0 z-0 pointer-events-none">
+        <div className="absolute inset-0 z-0 pointer-events-none select-none overflow-hidden">
           <Image
             src={imageSrc}
             alt={typeof title === "string" ? title : "Header Banner"}
             fill
             priority
             sizes="100vw"
-            className="object-cover object-center opacity-[0.14] grayscale"
+            className="object-cover object-center opacity-50 sm:opacity-55 scale-[1.01]"
           />
-          <div className="absolute inset-0 bg-gradient-to-r from-[#04040A] via-[#04040A]/85 to-[#04040A]/75" />
+          {/* Left-to-Right Contrast Veil: Dark behind left headline, luminous image visible on right */}
+          <div
+            className="absolute inset-0"
+            style={{
+              background:
+                "linear-gradient(90deg, #04040A 0%, rgba(4,4,10,0.88) 42%, rgba(4,4,10,0.52) 72%, rgba(4,4,10,0.34) 100%)",
+            }}
+          />
+          {/* Subtle Royal-Blue Tinted Atmospheric Top/Bottom Blend */}
+          <div
+            className="absolute inset-0"
+            style={{
+              background:
+                "linear-gradient(180deg, rgba(4,4,10,0.65) 0%, rgba(15,23,42,0.12) 48%, #04040A 100%)",
+            }}
+          />
         </div>
       )}
 
@@ -56,7 +71,7 @@ export default function BreadcrumbHero({
             const isLast = idx === breadcrumbs.length - 1;
             return (
               <span key={crumb.label || idx} className="inline-flex items-center gap-2">
-                <ChevronRight className="w-3 h-3 text-slate-600 shrink-0" />
+                <ChevronRight className="w-3.5 h-3.5 text-slate-500 shrink-0" strokeWidth={2} />
                 {crumb.href && !isLast ? (
                   <Link
                     href={crumb.href}

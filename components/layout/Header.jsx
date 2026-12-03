@@ -4,7 +4,7 @@ import { useState, useEffect, useRef } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { usePathname } from "next/navigation";
-import { ChevronDown, Menu, ArrowUpRight, Briefcase, Building2, Users, Globe, Mic, Calendar, Compass } from "lucide-react";
+import { ChevronDown, Menu, ArrowUpRight, Briefcase, Building2, Users, Globe, Mic, Compass } from "lucide-react";
 import { siteConfig } from "@/data/site";
 import MobileMenu from "./MobileMenu";
 import { trackStrategyCallClick } from "@/lib/analytics";
@@ -16,7 +16,6 @@ const getChildIcon = (label = "") => {
   if (l.includes("hhc") || l.includes("hospitality")) return Users;
   if (l.includes("web tycoons") || l.includes("digital")) return Globe;
   if (l.includes("speaking") || l.includes("keynote")) return Mic;
-  if (l.includes("strategy call")) return Calendar;
   if (l.includes("consulting")) return Compass;
   return Briefcase;
 };

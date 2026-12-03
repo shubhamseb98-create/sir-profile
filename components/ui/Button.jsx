@@ -36,7 +36,7 @@ export default function Button({
     outline:
       "bg-transparent text-[#93C5FD] border border-[#60A5FA]/45 hover:border-[#93C5FD]/75 hover:bg-[#3B82F6]/12",
     "light-primary":
-      "bg-[#04040A] text-white font-semibold hover:bg-gradient-to-r hover:from-[#2563EB] hover:to-[#4F46E5] border border-[#04040A] hover:border-[#2563EB] shadow-md hover:-translate-y-0.5",
+      "bg-gradient-to-r from-[#2563EB] to-[#4F46E5] hover:brightness-110 text-white font-semibold border border-[#93C5FD]/35 shadow-[0_8px_22px_rgba(37,99,235,0.28)] hover:shadow-[0_12px_28px_rgba(79,70,229,0.42)] hover:-translate-y-0.5",
     "light-secondary":
       "bg-white text-[#1E293B] border border-slate-300 hover:border-[#2563EB] hover:text-[#1D4ED8] hover:bg-[#EFF6FF]/50 shadow-sm hover:shadow hover:-translate-y-0.5",
     ghost:

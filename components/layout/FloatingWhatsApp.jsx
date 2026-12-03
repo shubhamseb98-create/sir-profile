@@ -58,7 +58,7 @@ export default function FloatingActionCluster() {
 
       {/* ── 2. Direct Call Circular Button ── */}
       <a
-        href={`tel:${siteConfig.phoneRaw}`}
+        href={`tel:+${siteConfig.phoneRaw}`}
         title="Call Direct"
         aria-label={`Call Dheeraj Aggarwal directly at ${siteConfig.phoneDisplay}`}
         className="w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-black/90 hover:bg-black text-white hover:text-[#93C5FD] border border-white/20 hover:border-[#60A5FA] flex items-center justify-center shadow-[0_8px_25px_rgba(0,0,0,0.6)] backdrop-blur-md transition-all duration-200 hover:-translate-y-1 active:scale-95 group cursor-pointer"

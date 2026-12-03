@@ -3,7 +3,7 @@ import ContactForm from "@/components/contact/ContactForm";
 import SectionHeading from "@/components/ui/SectionHeading";
 import BreadcrumbHero from "@/components/ui/BreadcrumbHero";
 import { siteConfig } from "@/data/site";
-import { MessageCircle, Calendar, ArrowUpRight, ShieldCheck } from "lucide-react";
+import { MessageCircle, Phone, ArrowUpRight, ShieldCheck } from "lucide-react";
 
 export const metadata = {
   title: "Contact & Book a Strategy Call | Dheeraj Aggarwal",
@@ -28,7 +28,7 @@ export default function ContactPage() {
           <SectionHeading
             eyebrow="DIRECT ACCESS"
             title="Executive Inquiry Desk"
-            description="Complete the brief below or connect directly for immediate calendar scheduling."
+            description="Complete the brief below or connect directly by phone or WhatsApp for immediate consultation."
             light={true}
             compact={true}
             animate={false}
@@ -60,22 +60,20 @@ export default function ContactPage() {
                     Direct Corporate Access
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed mt-1">
-                    Prefer direct scheduling? Connect via executive calendar booking or WhatsApp desk.
+                    Prefer direct connection? Call our office directly or message on the WhatsApp desk.
                   </p>
                 </div>
 
                 <div className="space-y-3">
                   <a
-                    href={siteConfig.calendlyUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="w-full py-3.5 px-4 rounded-xl bg-[#04040A] hover:bg-gradient-to-r hover:from-[#2563EB] hover:to-[#4F46E5] text-white transition-all flex items-center justify-between text-xs font-bold uppercase tracking-[0.1em]"
+                    href={`tel:+${siteConfig.phoneRaw}`}
+                    className="w-full py-3.5 px-4 rounded-xl bg-gradient-to-r from-[#2563EB] to-[#4F46E5] hover:brightness-110 text-white shadow-[0_8px_22px_rgba(37,99,235,0.28)] transition-all flex items-center justify-between text-xs font-bold uppercase tracking-[0.1em]"
                   >
                     <span className="flex items-center gap-3">
-                      <Calendar className="w-4 h-4 text-[#93C5FD]" />
-                      <span>Book 30-Min Diagnostic</span>
+                      <Phone className="w-4 h-4 text-white" strokeWidth={2} />
+                      <span>Call Direct · {siteConfig.phoneDisplay}</span>
                     </span>
-                    <ArrowUpRight className="w-4 h-4 text-[#93C5FD]" />
+                    <ArrowUpRight className="w-4 h-4 text-[#DBEAFE]" strokeWidth={2} />
                   </a>
 
                   <a
@@ -85,10 +83,10 @@ export default function ContactPage() {
                     className="w-full py-3.5 px-4 rounded-xl border border-slate-300 hover:border-[#2563EB] hover:text-[#1D4ED8] bg-white text-slate-900 transition-colors flex items-center justify-between text-xs font-bold uppercase tracking-[0.1em]"
                   >
                     <span className="flex items-center gap-3">
-                      <MessageCircle className="w-4 h-4 text-[#2563EB]" />
+                      <MessageCircle className="w-4 h-4 text-[#25D366]" strokeWidth={2} />
                       <span>Chat on WhatsApp</span>
                     </span>
-                    <ArrowUpRight className="w-4 h-4 text-slate-500" />
+                    <ArrowUpRight className="w-4 h-4 text-slate-500" strokeWidth={2} />
                   </a>
                 </div>
 

@@ -38,7 +38,6 @@ export const siteConfig = {
       children: [
         { label: "Business Consulting & Systems", href: "/consulting", desc: "Diagnostics, CRM architecture, SOPs & franchise modeling" },
         { label: "Digital Growth & Web Tycoons", href: "/digital-growth", desc: "Web engineering, organic Google dominance & ROAS" },
-        { label: "Book a Strategy Call", href: "/contact?type=strategy-call", desc: "Direct confidential executive consultation" },
       ],
     },
     {

@@ -69,22 +69,23 @@ export default function LeadershipVenturesPage() {
                       sizes="(max-width: 768px) 100vw, 400px"
                       className="object-cover transition-transform duration-500 ease-out group-hover:scale-[1.03]"
                     />
-                    <div className="absolute inset-0 bg-gradient-to-t from-[#090F1E]/85 via-transparent to-transparent pointer-events-none" />
+                    <div className="absolute inset-0 bg-gradient-to-t from-[#090F1E]/90 via-[#090F1E]/25 to-transparent pointer-events-none" />
+                    <span className="absolute top-3.5 right-3.5 z-10 inline-flex items-center gap-1.5 text-[11px] font-medium text-[#DBEAFE] px-3 py-1 rounded-full bg-[#04040A]/85 backdrop-blur-md border border-[#60A5FA]/35 whitespace-nowrap shrink-0">
+                      <span className="w-1.5 h-1.5 rounded-full bg-[#60A5FA]" />
+                      {v.status}
+                    </span>
                   </div>
 
                   <div className="p-6 sm:p-7 pb-0">
-                    <div className="flex items-center justify-between gap-2 pb-4 mb-4 border-b border-white/10">
-                      <span className="text-[11px] uppercase tracking-[0.14em] text-[#93C5FD] font-bold">
+                    <div className="flex items-center justify-between gap-3 pb-3.5 mb-4 border-b border-white/10">
+                      <span className="text-[11px] uppercase tracking-[0.12em] text-[#93C5FD] font-bold">
                         {v.category}
                       </span>
-                      <span className="text-[11px] text-slate-300 font-medium px-2.5 py-0.5 rounded-full bg-white/5 border border-white/10">
-                        {v.status}
+                      <span className="text-xs font-mono font-bold text-slate-400 tabular-nums shrink-0">
+                        0{idx + 1}
                       </span>
                     </div>
 
-                    <span className="text-xs font-bold text-slate-400 tabular-nums block mb-1">
-                      0{idx + 1}
-                    </span>
                     <h3 className="text-xl font-normal text-white mb-2.5 leading-snug">
                       {v.title}
                     </h3>

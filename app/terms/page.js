@@ -32,6 +32,7 @@ export default function TermsPage() {
         title="Terms of Strategic Engagement"
         description="Standard advisory guidelines, intellectual property terms, and consultation conditions governing bilateral corporate engagements."
         breadcrumbs={[{ label: "Terms of Engagement" }]}
+        imageSrc="/images/hero/hero-corporate-boardroom-clean.jpg"
       />
 
       <section className="py-[60px] bg-[#FFFFFF] border-b border-slate-200 font-sans">

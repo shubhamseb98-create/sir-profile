@@ -13,17 +13,6 @@ export const metadata = {
 };
 
 export default function HHCPage() {
-  const leadershipResponsibilities = [
-    "Institutional strategy and national community growth planning",
-    "Membership development, qualification, and executive engagement",
-    "Vendor vertical structuring and commercial monetization models",
-    "Curated event concepts, monthly calendars, and executive format design",
-    "Strategic partnerships and hospitality industry collaborations",
-    "Brand communication, executive positioning, and digital community reach",
-    "Operational systems, membership SOPs, and governance documentation",
-    "Leadership team structure, chapter coordination, and execution review",
-  ];
-
   const communityPillars = [
     {
       title: "Executive Networking Meets",
@@ -102,10 +91,10 @@ export default function HHCPage() {
         imageSrc="/images/transformations/hhc-hospitality-roundtable.jpg"
       />
 
-      {/* 2. Co-Director Role & Real Roundtable Photography (LIGHT - 60px padding) */}
+      {/* 2. Co-Director Role & Governance Narrative (LIGHT - 60px padding) */}
       <section className="py-[60px] bg-[#FFFFFF] border-b border-slate-200 font-sans">
         <div className="max-w-[1240px] w-full mx-auto px-4 sm:px-6 md:px-8">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
             <div className="lg:col-span-5">
               <SectionHeading
                 eyebrow="COMMUNITY LEADERSHIP"
@@ -117,7 +106,7 @@ export default function HHCPage() {
                 className="!mb-6"
               />
 
-              <div className="relative h-64 sm:h-72 w-full rounded-2xl overflow-hidden border border-slate-200 shadow-[0_8px_28px_rgba(15,23,42,0.06)]">
+              <div className="relative h-64 sm:h-72 w-full rounded-2xl overflow-hidden border border-slate-200 shadow-[0_10px_30px_rgba(15,23,42,0.06)]">
                 <Image
                   src="/images/transformations/hhc-hospitality-roundtable.jpg"
                   alt="Happy Hospitality Club Executive Roundtable"
@@ -129,24 +118,19 @@ export default function HHCPage() {
             </div>
 
             <div className="lg:col-span-7">
-              <span className="text-[11px] uppercase tracking-[0.16em] font-bold text-[#1D4ED8] block mb-3">
-                Co-Director Governance Charter
-              </span>
+              <div className="rounded-2xl bg-[#F8FAFC] border border-slate-200/90 p-6 sm:p-8 lg:p-9 shadow-[0_8px_28px_rgba(15,23,42,0.04)]">
+                <span className="text-[11px] uppercase tracking-[0.16em] font-bold text-[#1D4ED8] block mb-4">
+                  Co-Director Governance Charter
+                </span>
 
-              <div className="grid grid-cols-1 sm:grid-cols-2 border-t border-l border-slate-200">
-                {leadershipResponsibilities.map((duty, idx) => (
-                  <div
-                    key={duty}
-                    className="p-5 border-r border-b border-slate-200 bg-white hover:bg-[#F8FAFC] transition-colors"
-                  >
-                    <span className="text-xs font-bold text-[#1D4ED8] tabular-nums block mb-1.5">
-                      0{idx + 1}
-                    </span>
-                    <p className="text-xs sm:text-[13px] font-semibold text-slate-800 leading-snug">
-                      {duty}
-                    </p>
-                  </div>
-                ))}
+                <div className="space-y-4 border-l-2 border-[#2563EB] pl-5 text-sm sm:text-[15.5px] text-slate-700 leading-[1.8]">
+                  <p>
+                    As Co-Director of Happy Hospitality Club, Dheeraj Aggarwal guides institutional strategy, national community growth planning, and selective membership development—ensuring rigorous member qualification and sustained executive engagement across chapters. He oversees brand communication, executive positioning, and digital community expansion while curating signature event concepts, monthly programming calendars, and executive roundtable formats built around high-trust peer exchange.
+                  </p>
+                  <p>
+                    On the commercial and operational side, he architects structured vendor verticals and category-exclusive monetization models alongside strategic alliances across the hospitality ecosystem. Underlying every initiative are disciplined operational systems, membership SOPs, formal governance documentation, chapter leadership coordination, and periodic execution reviews designed for durable industry scale.
+                  </p>
+                </div>
               </div>
             </div>
           </div>
@@ -218,65 +202,70 @@ export default function HHCPage() {
             className="!mb-8 sm:!mb-10"
           />
 
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-4xl mx-auto">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8 max-w-5xl mx-auto items-stretch">
             {vendorTiers.map((tier) => (
-              <div
+              <article
                 key={tier.tier}
-                className={`group rounded-2xl overflow-hidden flex flex-col justify-between transition-colors ${
+                className={`group relative rounded-2xl overflow-hidden flex flex-col justify-between transition-all duration-300 ${
                   tier.featured
-                    ? "bg-[#EFF6FF] border-2 border-[#3B82F6] shadow-[0_12px_32px_rgba(37,99,235,0.1)]"
-                    : "bg-white border border-slate-200 shadow-sm hover:border-[#3B82F6]/45"
+                    ? "bg-gradient-to-b from-[#EFF6FF]/90 via-white to-white border-2 border-[#2563EB]/65 shadow-[0_18px_48px_rgba(37,99,235,0.12)]"
+                    : "bg-white border border-slate-200 shadow-[0_8px_28px_rgba(15,23,42,0.05)] hover:border-[#3B82F6]/50"
                 }`}
               >
                 <div>
-                  <div className="relative aspect-[16/9] w-full overflow-hidden bg-slate-100 border-b border-slate-200">
+                  <div className="relative aspect-[16/9] w-full overflow-hidden bg-slate-900 border-b border-slate-200/80">
                     <Image
                       src={tier.image}
                       alt={tier.tier}
                       fill
-                      sizes="(max-width: 768px) 100vw, 450px"
+                      sizes="(max-width: 768px) 100vw, 500px"
                       className="object-cover transition-transform duration-500 ease-out group-hover:scale-[1.03]"
                     />
+                    <div className="absolute inset-0 bg-gradient-to-t from-[#04040A]/70 via-[#04040A]/15 to-transparent pointer-events-none" />
+                    <span
+                      className={`absolute top-4 right-4 z-10 inline-flex items-center px-3.5 py-1 rounded-full text-[11px] font-semibold tracking-wide whitespace-nowrap shrink-0 shadow-md ${
+                        tier.featured
+                          ? "bg-gradient-to-r from-[#2563EB] to-[#4F46E5] text-white border border-[#93C5FD]/45"
+                          : "bg-[#04040A]/80 backdrop-blur-md text-[#DBEAFE] border border-white/15"
+                      }`}
+                    >
+                      {tier.featured ? "Exclusive Tier" : "Standard Membership"}
+                    </span>
                   </div>
 
-                  <div className="p-7 sm:p-8 pb-0">
-                    <div className="flex items-center justify-between gap-2 pb-4 mb-4 border-b border-slate-200">
-                      <span className="text-[11px] uppercase tracking-[0.14em] text-[#1D4ED8] font-bold">
-                        {tier.target}
-                      </span>
-                      {tier.featured && (
-                        <span className="text-[10px] uppercase tracking-[0.14em] font-bold bg-[#04040A] text-[#93C5FD] px-3 py-0.5 rounded-full">
-                          Exclusive Tier
-                        </span>
-                      )}
-                    </div>
+                  <div className="p-6 sm:p-8 pb-0">
+                    <span className="text-[11px] uppercase tracking-[0.14em] text-[#1D4ED8] font-bold block mb-2">
+                      {tier.target}
+                    </span>
 
-                    <h3 className="text-xl sm:text-2xl font-normal text-slate-900 mb-5">
+                    <h3 className="text-xl sm:text-2xl font-normal text-slate-900 mb-5 leading-snug">
                       {tier.tier}
                     </h3>
 
-                    <ul className="space-y-2.5 pt-4 border-t border-slate-200/80 mb-7">
+                    <ul className="space-y-3 pt-5 border-t border-slate-200/80 mb-7">
                       {tier.features.map((feat) => (
-                        <li key={feat} className="flex items-start gap-2.5 text-xs sm:text-[13px] text-slate-700">
-                          <Check className="w-4 h-4 text-[#2563EB] shrink-0 mt-0.5" strokeWidth={2.2} />
-                          <span className="leading-snug">{feat}</span>
+                        <li key={feat} className="flex items-start gap-3 text-xs sm:text-[13.5px] text-slate-700 leading-relaxed">
+                          <span className="w-5 h-5 rounded-full bg-[#EFF6FF] border border-[#BFDBFE] text-[#2563EB] flex items-center justify-center shrink-0 mt-0.5">
+                            <Check className="w-3 h-3" strokeWidth={2.4} />
+                          </span>
+                          <span>{feat}</span>
                         </li>
                       ))}
                     </ul>
                   </div>
                 </div>
 
-                <div className="px-7 sm:px-8 pb-7 sm:pb-8">
+                <div className="px-6 sm:px-8 pb-7 sm:pb-8">
                   <Button
                     href={tier.href}
-                    variant={tier.featured ? "light-primary" : "light-secondary"}
+                    variant={tier.featured ? "primary" : "light-secondary"}
                     size="md"
                     className="w-full"
                   >
                     {tier.ctaLabel}
                   </Button>
                 </div>
-              </div>
+              </article>
             ))}
           </div>
         </div>
